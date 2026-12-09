@@ -14,7 +14,3 @@ Twee Flask-toepassingen voor een geautomatiseerde deployment op een CML Linux-se
     pip install -r requirements.txt
     python flask_app.py
     python flask_app_login.py
-
-## Automatische deployment
-
-Zie `prep.sh` en `deploy.sh` (komen in de volgende stappen).
